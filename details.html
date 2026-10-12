@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Detailed current conditions and a 7-day weather forecast."
+    />
+    <title>Weather Forecast | Forecast</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Weather Forecast home">
+          <span class="brand-icon" aria-hidden="true">☀</span>
+          <span>weather<span class="brand-light">forecast</span></span>
+        </a>
+        <nav class="main-nav" aria-label="Main navigation">
+          <a class="nav-link" href="index.html">Dashboard</a>
+          <a class="nav-link active" href="details.html" aria-current="page"
+            >Forecast</a
+          >
+          <a class="nav-link" href="locations.html">Saved locations</a>
+        </nav>
+        <a class="back-link" href="index.html">← Dashboard</a>
+      </header>
+
+      <main class="inner-page">
+        <p class="eyebrow">LOCATION FORECAST</p>
+        <div class="page-title-row">
+          <div>
+            <h1>Fullerton, California</h1>
+            <p class="muted">Detailed conditions and the week ahead</p>
+          </div>
+          <a class="button button-secondary" href="locations.html"
+            >♡ <span>Save location</span></a
+          >
+        </div>
+
+        <section class="weather-hero detail-hero" aria-label="Current weather">
+          <div class="hero-topline">
+            <div>
+              <p class="eyebrow eyebrow-light">SUNDAY, OCTOBER 11</p>
+              <p class="hero-subtitle">Updated at 2:30 PM</p>
+            </div>
+            <span class="detail-current-icon" aria-hidden="true">☀️</span>
+          </div>
+          <div class="detail-current">
+            <div>
+              <p class="temperature">76<span>°</span></p>
+              <p class="condition">Mostly sunny</p>
+            </div>
+            <div class="detail-feels">
+              <span>Feels like</span><strong>78°</strong><span>High / Low</span
+              ><strong>82° / 61°</strong>
+            </div>
+          </div>
+          <div class="weather-stats" aria-label="Current weather details">
+            <div class="stat">
+              <span class="stat-icon" aria-hidden="true">💧</span
+              ><span class="stat-label">Humidity</span><strong>42%</strong>
+            </div>
+            <div class="stat">
+              <span class="stat-icon" aria-hidden="true">🌬️</span
+              ><span class="stat-label">Wind speed</span><strong>8 mph</strong>
+            </div>
+            <div class="stat">
+              <span class="stat-icon" aria-hidden="true">☀️</span
+              ><span class="stat-label">UV index</span
+              ><strong>5 <small>Moderate</small></strong>
+            </div>
+            <div class="stat">
+              <span class="stat-icon" aria-hidden="true">👁️</span
+              ><span class="stat-label">Visibility</span><strong>10 mi</strong>
+            </div>
+          </div>
+        </section>
+
+        <section
+          class="content-section detail-forecast"
+          aria-labelledby="week-heading"
+        >
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">THE WEEK AHEAD</p>
+              <h2 id="week-heading">7-day forecast</h2>
+            </div>
+          </div>
+          <div class="week-list">
+            <div class="week-row">
+              <strong>Today</strong><span class="week-date">Oct 11</span
+              ><span class="week-icon" aria-label="Sunny">☀️</span
+              ><span class="week-condition">Sunny</span
+              ><span class="week-rain"></span>
+              <div class="week-bar">
+                <span style="--bar-start: 42%; --bar-end: 100%"></span>
+              </div>
+              <strong>82°</strong><span class="week-low">61°</span>
+            </div>
+            <div class="week-row">
+              <strong>Monday</strong><span class="week-date">Oct 12</span
+              ><span class="week-icon" aria-label="Partly cloudy">🌤️</span
+              ><span class="week-condition">Partly cloudy</span
+              ><span class="week-rain"></span>
+              <div class="week-bar">
+                <span style="--bar-start: 39%; --bar-end: 91%"></span>
+              </div>
+              <strong>79°</strong><span class="week-low">60°</span>
+            </div>
+            <div class="week-row">
+              <strong>Tuesday</strong><span class="week-date">Oct 13</span
+              ><span class="week-icon" aria-label="Sunny">☀️</span
+              ><span class="week-condition">Sunny</span
+              ><span class="week-rain"></span>
+              <div class="week-bar">
+                <span style="--bar-start: 46%; --bar-end: 98%"></span>
+              </div>
+              <strong>81°</strong><span class="week-low">62°</span>
+            </div>
+            <div class="week-row">
+              <strong>Wednesday</strong><span class="week-date">Oct 14</span
+              ><span class="week-icon" aria-label="Cloudy">☁️</span
+              ><span class="week-condition">Cloudy</span
+              ><span class="week-rain"></span>
+              <div class="week-bar">
+                <span style="--bar-start: 35%; --bar-end: 80%"></span>
+              </div>
+              <strong>74°</strong><span class="week-low">59°</span>
+            </div>
+            <div class="week-row">
+              <strong>Thursday</strong><span class="week-date">Oct 15</span
+              ><span class="week-icon" aria-label="Light rain">🌦️</span
+              ><span class="week-condition">Light rain</span
+              ><span class="week-rain">30%</span>
+              <div class="week-bar">
+                <span style="--bar-start: 29%; --bar-end: 73%"></span>
+              </div>
+              <strong>71°</strong><span class="week-low">57°</span>
+            </div>
+            <div class="week-row">
+              <strong>Friday</strong><span class="week-date">Oct 16</span
+              ><span class="week-icon" aria-label="Partly cloudy">🌤️</span
+              ><span class="week-condition">Partly cloudy</span
+              ><span class="week-rain"></span>
+              <div class="week-bar">
+                <span style="--bar-start: 33%; --bar-end: 82%"></span>
+              </div>
+              <strong>75°</strong><span class="week-low">58°</span>
+            </div>
+            <div class="week-row">
+              <strong>Saturday</strong><span class="week-date">Oct 17</span
+              ><span class="week-icon" aria-label="Sunny">☀️</span
+              ><span class="week-condition">Sunny</span
+              ><span class="week-rain"></span>
+              <div class="week-bar">
+                <span style="--bar-start: 38%; --bar-end: 94%"></span>
+              </div>
+              <strong>80°</strong><span class="week-low">60°</span>
+            </div>
+          </div>
+          <p class="forecast-note">
+            Temperature bars show the relative daily low-to-high range.
+          </p>
+        </section>
+      </main>
+      <footer class="site-footer">
+        <span>Weather Forecast</span
+        ><span>Weather data shown for demonstration purposes.</span>
+      </footer>
+    </div>
+  </body>
+</html>
