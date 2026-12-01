@@ -158,6 +158,19 @@ h2 { margin-bottom: 0; font-size: 18px; font-weight: 700; }
 .location-fact strong { color: #536878; font-size: 10px; }
 .location-card-footer .text-link { margin-left: auto; font-size: 11px; }
 
+.weather-message { margin: 28px 0; padding: 18px 20px; border: 1px solid var(--line); border-radius: 12px; color: #647786; background: var(--surface); }
+.weather-message p { margin: 0; }
+.weather-error { display: flex; align-items: center; justify-content: space-between; gap: 16px; border-color: #f0caca; color: #9c3d3d; background: #fff8f8; }
+.empty-saved, .empty-locations { padding: 15px 0; font-size: 12px; }
+.empty-locations { margin: 0; padding: 20px; border: 1px solid var(--line); border-radius: 12px; background: #fff; }
+.saved-location-button { width: 100%; border: 0; color: inherit; background: transparent; text-align: left; cursor: pointer; }
+.saved-location-button:hover { background: #f7fbfd; }
+.back-to-dashboard { display: inline-block; margin-top: 20px; border: 0; background: transparent; cursor: pointer; }
+.remove-location { margin-left: 0 !important; color: #a45b5b; }
+.remove-location:hover { color: #803d3d; }
+button:focus-visible, a:focus-visible, input:focus-visible { outline: 3px solid #78b9e8; outline-offset: 3px; }
+button:disabled { cursor: not-allowed; opacity: .65; }
+
 @media (max-width: 760px) {
   .app-shell { width: min(100% - 32px, 600px); }
   .site-header { min-height: auto; flex-wrap: wrap; gap: 0; padding: 15px 0 0; }
@@ -208,4 +221,5 @@ h2 { margin-bottom: 0; font-size: 18px; font-weight: 700; }
   .location-fact strong { font-size: 9px; }
   .location-card-footer .text-link { font-size: 10px; }
   .site-footer { gap: 10px; font-size: 9px; }
+  .weather-error { align-items: flex-start; flex-direction: column; }
 }
